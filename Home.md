@@ -1,6 +1,7 @@
 <h1>Welcome to the More Ores for MC wiki!</h1>
 <h2>Items</h2>
 <h3>Raw Ruby</h3>
+![raw_ruby.png](https://raw.githubusercontent.com/MOFMC/MOFMC/master/src/main/resources/assets/mofmc/textures/item/raw_ruby.png)
 <h3>Ruby</h3>
 <h3>Raw Fool's Gold</h3>
 <h3>Fool's Gold Ingot</h3>
