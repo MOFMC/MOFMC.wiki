@@ -43,6 +43,23 @@
 <img width="80px" height="80px" alt="fools_gold_axe.png" src="https://github.com/MOFMC/MOFMC.GitHub.io/blob/main/fools_gold_axe.png?raw=true"></img>
 <h3>Fool's Gold Hoe</h3>
 <img width="80px" height="80px" alt="fools_gold_hoe.png" src="https://github.com/MOFMC/MOFMC.GitHub.io/blob/main/fools_gold_hoe.png?raw=true"></img>
+<h2>Armor</h2>
+<h3>Ruby Helmet</h3>
+<img width="80px" height="80px" alt="ruby_helmet.png" src="https://github.com/MOFMC/MOFMC.GitHub.io/blob/main/ruby_helmet.png?raw=true"></img>
+<h3>Ruby Chestplate</h3>
+<img width="80px" height="80px" alt="ruby_chestplate.png" src="https://github.com/MOFMC/MOFMC.GitHub.io/blob/main/ruby_chestplate.png?raw=true"></img>
+<h3>Ruby Leggings</h3>
+<img width="80px" height="80px" alt="ruby_leggings.png" src="https://github.com/MOFMC/MOFMC.GitHub.io/blob/main/ruby_leggings.png?raw=true"></img>
+<h3>Ruby Boots</h3>
+<img width="80px" height="80px" alt="ruby_boots.png" src="https://github.com/MOFMC/MOFMC.GitHub.io/blob/main/ruby_boots.png?raw=true"></img>
+<h3>Fool's Gold Helmet</h3>
+<img width="80px" height="80px" alt="fools_gold_helmet.png" src="https://github.com/MOFMC/MOFMC.GitHub.io/blob/main/fools_gold_helmet.png?raw=true"></img>
+<h3>Fool's Gold Chestplate</h3>
+<img width="80px" height="80px" alt="fools_gold_chestplate.png" src="https://github.com/MOFMC/MOFMC.GitHub.io/blob/main/fools_gold_chestplate.png?raw=true"></img>
+<h3>Fool's Gold Leggings</h3>
+<img width="80px" height="80px" alt="fools_gold_leggings.png" src="https://github.com/MOFMC/MOFMC.GitHub.io/blob/main/fools_gold_leggings.png?raw=true"></img>
+<h3>Fool's Gold Boots</h3>
+<img width="80px" height="80px" alt="fools_gold_boots.png" src="https://github.com/MOFMC/MOFMC.GitHub.io/blob/main/fools_gold_boots.png?raw=true"></img>
 <h2>Advancements</h2>
 <h3>Rubies!</h3>
 <h3>April Fool's!</h3>
